@@ -1,0 +1,2452 @@
+{
+  "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+  "total_stickers": 33,
+  "regular_stickers": 32,
+  "completion_reward": "33-golden-froglet",
+  "completion_rule": "Golden Froglet unlocks when all 32 regular stickers are collected",
+  "stickers": [
+    {
+      "id": "01-sleepy-moon",
+      "title": "Sleepy Moon",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        112,
+        83,
+        142
+      ],
+      "baked_outline_stripped": true,
+      "baked_outline_ring_cream_ratio": 3.0,
+      "baked_outline_inner_cream_ratio": 1.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/01-sleepy-moon.png",
+      "outputs": {
+        "final_512": "final/01-sleepy-moon.png",
+        "final_1024": "final-1024/01-sleepy-moon.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "kept",
+      "pose": "Curled asleep on a lily pad with a tiny crescent moon, 3/4 side view, eyes closed",
+      "number": 1,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "02-cozy-swaddle",
+      "title": "Cozy Swaddle",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        115,
+        86,
+        140
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/02-cozy-swaddle.png",
+      "outputs": {
+        "final_512": "final/02-cozy-swaddle.png",
+        "final_1024": "final-1024/02-cozy-swaddle.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "kept",
+      "pose": "Snugly wrapped in a cream swaddle, only head and a hint of hands visible, front view, eyes closed",
+      "number": 2,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "03-cloud-nap",
+      "title": "Cloud Nap",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        121,
+        87,
+        141
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.959731543624161,
+      "source_raw": "raw/03-cloud-nap.png",
+      "outputs": {
+        "final_512": "final/03-cloud-nap.png",
+        "final_1024": "final-1024/03-cloud-nap.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "kept",
+      "pose": "Lying asleep on a fluffy white cloud, head toward camera, eyes closed",
+      "number": 3,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "04-nightlight-lantern",
+      "title": "Nightlight Lantern",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        113,
+        84,
+        140
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.9907621247113164,
+      "source_raw": "raw/04-nightlight-lantern.png",
+      "outputs": {
+        "final_512": "final/04-nightlight-lantern.png",
+        "final_1024": "final-1024/04-nightlight-lantern.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "kept",
+      "pose": "Front-facing sit, holding a glowing brass lantern in both hands, eyes open, happy",
+      "number": 4,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "05-music-box",
+      "title": "Music Box",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        110,
+        83,
+        138
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/05-music-box.png",
+      "outputs": {
+        "final_512": "final/05-music-box.png",
+        "final_1024": "final-1024/05-music-box.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "redone",
+      "pose": "3/4 dancing sway with one foot lifted, hugging a tiny wooden music box, gold music notes",
+      "number": 5,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "06-starry-pajamas",
+      "title": "Starry Pajamas",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        116,
+        93,
+        121
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.934640522875817,
+      "source_raw": "raw/06-starry-pajamas.png",
+      "outputs": {
+        "final_512": "final/06-starry-pajamas.png",
+        "final_1024": "final-1024/06-starry-pajamas.png"
+      },
+      "category": "Bedtime & Sleep",
+      "status": "kept",
+      "pose": "Front-facing sit wearing blue star pajamas, arms slightly out, eyes open, smiling",
+      "number": 6,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "07-bottle-buddy",
+      "title": "Bottle Buddy",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        113,
+        86,
+        141
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/07-bottle-buddy.png",
+      "outputs": {
+        "final_512": "final/07-bottle-buddy.png",
+        "final_1024": "final-1024/07-bottle-buddy.png"
+      },
+      "category": "Feeding & Care",
+      "status": "redone",
+      "pose": "Diagonal recline, drinking from a cream baby bottle with an orange ring and yellow nipple",
+      "number": 7,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "08-tiny-bib",
+      "title": "Tiny Bib",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        111,
+        84,
+        137
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.9930555555555556,
+      "source_raw": "raw/08-tiny-bib.png",
+      "outputs": {
+        "final_512": "final/08-tiny-bib.png",
+        "final_1024": "final-1024/08-tiny-bib.png"
+      },
+      "category": "Feeding & Care",
+      "status": "redone",
+      "pose": "Leaning mid-spoonful, 3/4 view, wearing a cream polka-dot bib, wooden spoon at the mouth",
+      "number": 8,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "09-bubble-bath",
+      "title": "Bubble Bath",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        109,
+        81,
+        132
+      ],
+      "baked_outline_stripped": true,
+      "baked_outline_ring_cream_ratio": 8.0,
+      "baked_outline_inner_cream_ratio": 1.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/09-bubble-bath.png",
+      "outputs": {
+        "final_512": "final/09-bubble-bath.png",
+        "final_1024": "final-1024/09-bubble-bath.png"
+      },
+      "category": "Feeding & Care",
+      "status": "kept",
+      "pose": "Front sit in a mound of bubbles with a tiny yellow rubber duck, eyes open",
+      "number": 9,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "10-diaper-pro",
+      "title": "Diaper Pro",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 1,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        106,
+        84,
+        131
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/10-diaper-pro.png",
+      "outputs": {
+        "final_512": "final/10-diaper-pro.png",
+        "final_1024": "final-1024/10-diaper-pro.png"
+      },
+      "number": 10,
+      "category": "Feeding & Care",
+      "status": "redone-v2",
+      "pose": "Crawling on all fours wearing a cream cloth diaper with a sage safety pin, head turned naturally in the direction of the crawl",
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "11-tummy-time",
+      "title": "Tummy Time",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        111,
+        84,
+        139
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/11-tummy-time.png",
+      "outputs": {
+        "final_512": "final/11-tummy-time.png",
+        "final_1024": "final-1024/11-tummy-time.png"
+      },
+      "category": "Feeding & Care",
+      "status": "new",
+      "pose": "On tummy, head lifted looking forward, arms planted, front-low camera",
+      "number": 11,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "12-pacifier-peace",
+      "title": "Pacifier Peace",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        110,
+        83,
+        135
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/12-pacifier-peace.png",
+      "outputs": {
+        "final_512": "final/12-pacifier-peace.png",
+        "final_1024": "final-1024/12-pacifier-peace.png"
+      },
+      "category": "Feeding & Care",
+      "status": "new",
+      "pose": "Side-lying curl with a cream pacifier, sleepy half-open eyes",
+      "number": 12,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "13-hospital-beanie",
+      "title": "Hospital Beanie",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        112,
+        85,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.9738933030646992,
+      "source_raw": "raw/13-hospital-beanie.png",
+      "outputs": {
+        "final_512": "final/13-hospital-beanie.png",
+        "final_1024": "final-1024/13-hospital-beanie.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Peeking from a striped knit newborn cap, hands on the brim, wrapped in a cream swaddle",
+      "number": 13,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "14-bag-peek",
+      "title": "Bag Peek",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        112,
+        85,
+        138
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/14-bag-peek.png",
+      "outputs": {
+        "final_512": "final/14-bag-peek.png",
+        "final_1024": "final-1024/14-bag-peek.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Peeking over the rim of a soft open canvas diaper bag, hands hooked on the edge",
+      "number": 14,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "15-tiny-booties",
+      "title": "Tiny Booties",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        110,
+        83,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/15-tiny-booties.png",
+      "outputs": {
+        "final_512": "final/15-tiny-booties.png",
+        "final_1024": "final-1024/15-tiny-booties.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Sitting with legs extended, wearing tiny knitted cream booties with sage cuffs and pompoms",
+      "number": 15,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "16-car-seat-cub",
+      "title": "Car-Seat Cub",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        112,
+        85,
+        138
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/16-car-seat-cub.png",
+      "outputs": {
+        "final_512": "final/16-car-seat-cub.png",
+        "final_1024": "final-1024/16-car-seat-cub.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Reclined in a small infant car seat, looking off to the side, cozy",
+      "number": 16,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "17-bassinet-nest",
+      "title": "Bassinet Nest",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        111,
+        85,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/17-bassinet-nest.png",
+      "outputs": {
+        "final_512": "final/17-bassinet-nest.png",
+        "final_1024": "final-1024/17-bassinet-nest.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Tucked in a small cream bassinet with a sage bow, gazing slightly upward",
+      "number": 17,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "18-name-blocks",
+      "title": "Name Blocks",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        109,
+        84,
+        137
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/18-name-blocks.png",
+      "outputs": {
+        "final_512": "final/18-name-blocks.png",
+        "final_1024": "final-1024/18-name-blocks.png"
+      },
+      "category": "Pregnancy & Prep",
+      "status": "new",
+      "pose": "Kneeling, slightly high 3/4 angle, placing wooden alphabet blocks A B C",
+      "number": 18,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "19-peek-a-boo",
+      "title": "Peek-a-Boo",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        110,
+        83,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/19-peek-a-boo.png",
+      "outputs": {
+        "final_512": "final/19-peek-a-boo.png",
+        "final_1024": "final-1024/19-peek-a-boo.png"
+      },
+      "category": "Play & Games",
+      "status": "new",
+      "pose": "Hiding behind a green lily pad held like a shield, face and one hand peeking around the edge",
+      "number": 19,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "20-happy-hop",
+      "title": "Happy Hop",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 2,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        109,
+        85,
+        135
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/20-happy-hop.png",
+      "outputs": {
+        "final_512": "final/20-happy-hop.png",
+        "final_1024": "final-1024/20-happy-hop.png"
+      },
+      "category": "Play & Games",
+      "status": "cleaned",
+      "pose": "Mid-air hop, 3/4 side, limbs out, clean with no dust puff",
+      "number": 20,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "21-rattle-shake",
+      "title": "Rattle Shake",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        83,
+        135
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/21-rattle-shake.png",
+      "outputs": {
+        "final_512": "final/21-rattle-shake.png",
+        "final_1024": "final-1024/21-rattle-shake.png"
+      },
+      "category": "Play & Games",
+      "status": "new",
+      "pose": "Upright 3/4, standing on one foot, shaking a pastel star rattle above the head",
+      "number": 21,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "22-morning-stretch",
+      "title": "Morning Stretch",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        109,
+        83,
+        137
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/22-morning-stretch.png",
+      "outputs": {
+        "final_512": "final/22-morning-stretch.png",
+        "final_1024": "final-1024/22-morning-stretch.png"
+      },
+      "category": "Play & Games",
+      "status": "new",
+      "pose": "Sitting tall, both arms raised, eyes squeezed shut in a cute yawn",
+      "number": 22,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "23-yarn-ball-hug",
+      "title": "Yarn Ball Hug",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        83,
+        133
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/23-yarn-ball-hug.png",
+      "outputs": {
+        "final_512": "final/23-yarn-ball-hug.png",
+        "final_1024": "final-1024/23-yarn-ball-hug.png"
+      },
+      "category": "Play & Games",
+      "status": "new",
+      "pose": "Crouched on all fours in a side 3/4, hugging a soft cream yarn ball",
+      "number": 23,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "24-story-time",
+      "title": "Story Time",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        108,
+        84,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.9459757442116868,
+      "source_raw": "raw/24-story-time.png",
+      "outputs": {
+        "final_512": "final/24-story-time.png",
+        "final_1024": "final-1024/24-story-time.png"
+      },
+      "category": "Play & Games",
+      "status": "cleaned",
+      "pose": "Kneeling with chin on one hand, looking down at an open tiny picture book, no purple",
+      "number": 24,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "25-first-wave",
+      "title": "First Wave",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        83,
+        133
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/25-first-wave.png",
+      "outputs": {
+        "final_512": "final/25-first-wave.png",
+        "final_1024": "final-1024/25-first-wave.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "new",
+      "pose": "Upright standing-sit, one hand waving at shoulder height, friendly smile, no props",
+      "number": 25,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "26-star-trophy",
+      "title": "Star Trophy",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        105,
+        82,
+        131
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/26-star-trophy.png",
+      "outputs": {
+        "final_512": "final/26-star-trophy.png",
+        "final_1024": "final-1024/26-star-trophy.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "new",
+      "pose": "Standing proud, chest out, gold star trophy held high, other hand on hip",
+      "number": 26,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "27-firefly-watch",
+      "title": "Firefly Watch",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        84,
+        130
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/27-firefly-watch.png",
+      "outputs": {
+        "final_512": "final/27-firefly-watch.png",
+        "final_1024": "final-1024/27-firefly-watch.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "new",
+      "pose": "Reclining, chin lifted, looking up at three close glowing fireflies, hands clasped in wonder",
+      "number": 27,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "28-wobbly-stand",
+      "title": "Wobbly Stand",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        83,
+        133
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/28-wobbly-stand.png",
+      "outputs": {
+        "final_512": "final/28-wobbly-stand.png",
+        "final_1024": "final-1024/28-wobbly-stand.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "new",
+      "pose": "First standing attempt, front view, both arms stretched out sideways for balance",
+      "number": 28,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "29-star-hug",
+      "title": "Star Hug",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        111,
+        85,
+        133
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/29-star-hug.png",
+      "outputs": {
+        "final_512": "final/29-star-hug.png",
+        "final_1024": "final-1024/29-star-hug.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "cleaned",
+      "pose": "Gently floating, curled around and hugging a warm gold star, peaceful closed eyes, no floating specks",
+      "number": 29,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "30-tiny-umbrella",
+      "title": "Tiny Umbrella",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        84,
+        132
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/30-tiny-umbrella.png",
+      "outputs": {
+        "final_512": "final/30-tiny-umbrella.png",
+        "final_1024": "final-1024/30-tiny-umbrella.png"
+      },
+      "category": "Milestones & Streaks",
+      "status": "new",
+      "pose": "Walking side 3/4 under a small cream-and-sage umbrella, a few soft raindrops",
+      "number": 30,
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "31-lullaby-headphones",
+      "title": "Lullaby Headphones",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        108,
+        84,
+        136
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/31-lullaby-headphones.png",
+      "outputs": {
+        "final_512": "final/31-lullaby-headphones.png",
+        "final_1024": "final-1024/31-lullaby-headphones.png"
+      },
+      "number": 31,
+      "category": "Bedtime & Sleep",
+      "status": "new",
+      "pose": "Sitting back with head tilted, eyes closed, wearing oversized cream-and-sage headphones, hands on the cups",
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "32-splash-puddle",
+      "title": "Splash Puddle",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        107,
+        85,
+        131
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 1.0,
+      "source_raw": "raw/32-splash-puddle.png",
+      "outputs": {
+        "final_512": "final/32-splash-puddle.png",
+        "final_1024": "final-1024/32-splash-puddle.png"
+      },
+      "number": 32,
+      "category": "Play & Games",
+      "status": "new",
+      "pose": "Mid-stomp in a shallow clean-water puddle, one foot splashing, delighted 3/4 view",
+      "role": "regular",
+      "is_completion_reward": false
+    },
+    {
+      "id": "33-golden-froglet",
+      "title": "Golden Froglet",
+      "booklet": "Together Pond Sticker Booklet 1: Pond Beginnings",
+      "wave": 3,
+      "canvas_px": 1024,
+      "final_sizes": [
+        512,
+        1024
+      ],
+      "outline_px_at_1024": 19,
+      "shadow": {
+        "offset_xy": [
+          8,
+          12
+        ],
+        "blur_px": 16,
+        "alpha": 72,
+        "color": [
+          30,
+          28,
+          26
+        ]
+      },
+      "layer_order_bottom_to_top": [
+        "shadow.png",
+        "outline.png",
+        "character.png"
+      ],
+      "layers": {
+        "shadow.png": {
+          "role": "soft drop shadow of the die-cut silhouette",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "outline.png": {
+          "role": "crisp white die-cut sticker backing / border (dilated silhouette)",
+          "size": [
+            1024,
+            1024
+          ],
+          "dilation_px": 19
+        },
+        "character.png": {
+          "role": "isolated Froglet + props, transparent background, no white border",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "background_sample_rgb": [
+        108,
+        85,
+        134
+      ],
+      "baked_outline_stripped": false,
+      "baked_outline_ring_cream_ratio": 0.0,
+      "baked_outline_inner_cream_ratio": 0.0,
+      "placement_scale": 0.9953596287703016,
+      "source_raw": "raw/33-golden-froglet.png",
+      "outputs": {
+        "final_512": "final/33-golden-froglet.png",
+        "final_1024": "final-1024/33-golden-froglet.png"
+      },
+      "number": 33,
+      "category": "Milestones & Streaks",
+      "status": "completion-reward",
+      "pose": "Special golden-amber Froglet wearing a tiny gold crown, presenting a glowing golden lily pad; unlocked when all 32 regular stickers are collected",
+      "role": "completion",
+      "unlocks_when": "all_32_regular_stickers_collected",
+      "is_completion_reward": true
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "generated": "2026-11-28",
+  "note": "Add a new album by adding an entry here plus its folder under albums/. No code change needed.",
+  "credits": "Piano samples: Salamander Grand Piano by Alexander Holm (CC BY 3.0, creativecommons.org/licenses/by/3.0). Room: Voxengo impulse response.",
+  "unlock_all": {
+    "price_usd": null,
+    "status": "TBD - config placeholder, Ian has not set it"
+  },
+  "albums": [
+    {
+      "id": "sleepy-froglet-vol-1",
+      "title": "Sleepy Froglet, Vol. 1",
+      "artist": "Sleepy Froglet",
+      "genre": "Original lullabies",
+      "kind": "original",
+      "price_usd": 0,
+      "price_label": "Free",
+      "release_date": null,
+      "available_from": null,
+      "released_on_streaming": true,
+      "cover": "albums/sleepy-froglet-vol-1/cover.jpg",
+      "cover_thumb": "albums/sleepy-froglet-vol-1/cover-400.jpg",
+      "audio_format": "m4a (AAC-LC, 160 kbps, 44.1 kHz stereo)",
+      "track_count": 5,
+      "total_duration_seconds": 343.0,
+      "tracks": [
+        {
+          "number": 1,
+          "id": "moon-on-the-pond",
+          "title": "Moon on the Pond",
+          "file": "albums/sleepy-froglet-vol-1/tracks/01-moon-on-the-pond.m4a",
+          "duration_seconds": 69.1,
+          "bytes": 1372262
+        },
+        {
+          "number": 2,
+          "id": "little-ripples",
+          "title": "Little Ripples",
+          "file": "albums/sleepy-froglet-vol-1/tracks/02-little-ripples.m4a",
+          "duration_seconds": 68.9,
+          "bytes": 1365008
+        },
+        {
+          "number": 3,
+          "id": "firefly-hush",
+          "title": "Firefly Hush",
+          "file": "albums/sleepy-froglet-vol-1/tracks/03-firefly-hush.m4a",
+          "duration_seconds": 69.6,
+          "bytes": 1382495
+        },
+        {
+          "number": 4,
+          "id": "sleepy-reeds",
+          "title": "Sleepy Reeds",
+          "file": "albums/sleepy-froglet-vol-1/tracks/04-sleepy-reeds.m4a",
+          "duration_seconds": 67.2,
+          "bytes": 1337628
+        },
+        {
+          "number": 5,
+          "id": "starlight-drift",
+          "title": "Starlight Drift",
+          "file": "albums/sleepy-froglet-vol-1/tracks/05-starlight-drift.m4a",
+          "duration_seconds": 68.2,
+          "bytes": 1354708
+        }
+      ]
+    },
+    {
+      "id": "silent-night-sleepy-froglet",
+      "title": "Silent Night, Sleepy Froglet",
+      "artist": "Sleepy Froglet",
+      "genre": "Christmas lullabies",
+      "kind": "public-domain",
+      "price_usd": 1,
+      "price_label": "$1",
+      "release_date": "2026-12-01",
+      "available_from": "2026-12-01",
+      "released_on_streaming": false,
+      "cover": "albums/silent-night-sleepy-froglet/cover.jpg",
+      "cover_thumb": "albums/silent-night-sleepy-froglet/cover-400.jpg",
+      "audio_format": "m4a (AAC-LC, 160 kbps, 44.1 kHz stereo)",
+      "track_count": 9,
+      "total_duration_seconds": 735.7,
+      "tracks": [
+        {
+          "number": 1,
+          "id": "jingle-bells",
+          "title": "Jingle Bells",
+          "file": "albums/silent-night-sleepy-froglet/tracks/01-jingle-bells.m4a",
+          "duration_seconds": 99.6,
+          "bytes": 2006696
+        },
+        {
+          "number": 2,
+          "id": "deck-the-halls",
+          "title": "Deck the Halls",
+          "file": "albums/silent-night-sleepy-froglet/tracks/02-deck-the-halls.m4a",
+          "duration_seconds": 64.3,
+          "bytes": 1289286
+        },
+        {
+          "number": 3,
+          "id": "we-wish-you-a-merry-christmas",
+          "title": "We Wish You a Merry Christmas",
+          "file": "albums/silent-night-sleepy-froglet/tracks/03-we-wish-you-a-merry-christmas.m4a",
+          "duration_seconds": 63.1,
+          "bytes": 1265797
+        },
+        {
+          "number": 4,
+          "id": "o-christmas-tree",
+          "title": "O Christmas Tree",
+          "file": "albums/silent-night-sleepy-froglet/tracks/04-o-christmas-tree.m4a",
+          "duration_seconds": 51.0,
+          "bytes": 1017724
+        },
+        {
+          "number": 5,
+          "id": "hark-the-herald-angels-sing",
+          "title": "Hark the Herald Angels Sing",
+          "file": "albums/silent-night-sleepy-froglet/tracks/05-hark-the-herald-angels-sing.m4a",
+          "duration_seconds": 75.8,
+          "bytes": 1524599
+        },
+        {
+          "number": 6,
+          "id": "the-first-noel",
+          "title": "The First Noel",
+          "file": "albums/silent-night-sleepy-froglet/tracks/06-the-first-noel.m4a",
+          "duration_seconds": 78.3,
+          "bytes": 1573767
+        },
+        {
+          "number": 7,
+          "id": "away-in-a-manger",
+          "title": "Away in a Manger",
+          "file": "albums/silent-night-sleepy-froglet/tracks/07-away-in-a-manger.m4a",
+          "duration_seconds": 90.1,
+          "bytes": 1810715
+        },
+        {
+          "number": 8,
+          "id": "o-holy-night",
+          "title": "O Holy Night",
+          "file": "albums/silent-night-sleepy-froglet/tracks/08-o-holy-night.m4a",
+          "duration_seconds": 140.4,
+          "bytes": 2834165
+        },
+        {
+          "number": 9,
+          "id": "silent-night",
+          "title": "Silent Night",
+          "file": "albums/silent-night-sleepy-froglet/tracks/09-silent-night.m4a",
+          "duration_seconds": 73.1,
+          "bytes": 1470185
+        }
+      ]
+    }
+  ]
+}

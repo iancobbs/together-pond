@@ -1,0 +1,24 @@
+{
+  "name": "Together Pond",
+  "short_name": "Together Pond",
+  "description": "A calm pregnancy and baby companion with offline lullabies. A Fridge Door app from Steady Hand Apps.",
+  "start_url": "/together-pond/",
+  "scope": "/together-pond/",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#f4f0e6",
+  "icons": [
+    {
+      "src": "/together-pond/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/together-pond/icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
